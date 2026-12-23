@@ -20,8 +20,8 @@ A summary of all the components that are provided, and their current versions:
 | RJCP.Core.CommandLine v0.9.2          | Command line parsing using reflection.                                    |
 | RJCP.Core.Datastructures v0.2.2       | Collection of useful algorithms and datastructures.                       |
 | RJCP.Core.Environment v0.3.1          | Information about the environment.                                        |
-| RJCP.Core.Environment.Version v0.3.3  | Get Windows and .NET version information.                                 |
-| RJCP.Core.SysCompat v0.2.1            | Allow some .NET 8.0 features also in .NET Framework projects.             |
+| RJCP.Core.Environment.Version v0.3.4  | Get Windows and .NET version information.                                 |
+| RJCP.Core.SysCompat v0.2.2            | Allow some .NET 8.0 features also in .NET Framework projects.             |
 | RJCP.Core.Text v0.5.2                 | Text processing routines, with an "sprintf" equivalent.                   |
 | RJCP.Core.Xml v0.2.2                  | Parse XML with less memory impact.                                        |
 | RJCP.Diagnostics.CpuId v0.8.3         | Read CPUID information on Windows for x86 machines.                       |
@@ -32,7 +32,7 @@ A summary of all the components that are provided, and their current versions:
 | RJCP.IO.Buffer v0.2.3                 | Manages copy buffers for I/O.                                             |
 | RJCP.IO.Device v0.8.4                 | Query devices on Windows                                                  |
 | RJCP.IO.Path v0.2.2                   | File name and path parsing.                                               |
-| RJCP.SerialPortStream v3.0.5          | Talk with the serial port on Linux and Windows.                           |
+| RJCP.SerialPortStream v3.0.6          | Talk with the serial port on Linux and Windows.                           |
 | RJCP.SerialPortStream.Virtual v3.0.2  | Virtual serial ports, intended for testing your protocols with injection. |
 | RJCP.Threading v0.3.0                 | Basic threading support utilities.                                        |
 

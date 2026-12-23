@@ -8,6 +8,7 @@ keywords: RJCP, History, Version History
 The topics in this section describe the various changes made to the RJCP project
 over the life of the project.
 
+- [](@v2026w52.3)
 - [](@v2026w13.4)
 - [](@v2025w39.5)
 - [](@v2025w33.4)

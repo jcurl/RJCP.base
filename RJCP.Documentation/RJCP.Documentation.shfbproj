@@ -183,6 +183,7 @@
     <None Include="Content\VersionHistory\2025w33.4.md" />
     <None Include="Content\VersionHistory\2025w39.5.md" />
     <None Include="Content\VersionHistory\2026w13.4.md" />
+    <None Include="Content\VersionHistory\2026w52.3.md" />
     <None Include="Content\VersionHistory\VersionHistory.md" />
     <None Include="Content\RJCP.Root.aml" />
     <None Include="Content\Welcome.md" />
@@ -192,6 +193,16 @@
   </ItemGroup>
   <ItemGroup>
     <Content Include="icons\Help.png" />
+  </ItemGroup>
+  <!-- Dependencies of the documented assemblies. Without these, MRefBuilder can't resolve the types, and generates
+       incorrect member identifiers that don't match the XML documentation. -->
+  <ItemGroup>
+    <Reference Include="Microsoft.Extensions.Logging.Abstractions">
+      <HintPath>$(USERPROFILE)\.nuget\packages\microsoft.extensions.logging.abstractions\10.0.0\lib\net10.0\Microsoft.Extensions.Logging.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Options">
+      <HintPath>$(USERPROFILE)\.nuget\packages\microsoft.extensions.options\10.0.0\lib\net10.0\Microsoft.Extensions.Options.dll</HintPath>
+    </Reference>
   </ItemGroup>
   <!-- Import the common build targets during NuGet restore because before the packages are being installed, $(SHFBROOT) is not set yet -->
   <Import Project="$(MSBuildToolsPath)\Microsoft.Common.targets" Condition="'$(MSBuildRestoreSessionId)' != ''" />

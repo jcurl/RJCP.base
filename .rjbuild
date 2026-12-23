@@ -6,7 +6,7 @@
 ; CpuID - Bugfix, doesn't affect release
 ; xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx = release/v0.x.x
 ; CrashReporter - Analyzer updates
-; xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx = release/v0.x.x
+19c7e64b3e4b06c9fa6b4b19c38d06132695d6ad = release/v0.5.3
 ; Datastructures - Analyzer updates
 ; xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx = release/v0.x.x
 ; Device Manager - Documentation updates
