@@ -177,15 +177,15 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="Content\RJCP.Reference.aml" />
-    <None Include="Content\VersionHistory\2024w10.6.aml" />
-    <None Include="Content\VersionHistory\2025w16.7.aml" />
-    <None Include="Content\VersionHistory\2025w18.6.aml" />
-    <None Include="Content\VersionHistory\2025w33.4.aml" />
-    <None Include="Content\VersionHistory\2025w39.5.aml" />
-    <None Include="Content\VersionHistory\2026w13.4.aml" />
-    <None Include="Content\VersionHistory\VersionHistory.aml" />
-    <None Include="Content\Welcome.aml" />
+    <None Include="Content\VersionHistory\2024w10.6.md" />
+    <None Include="Content\VersionHistory\2025w16.7.md" />
+    <None Include="Content\VersionHistory\2025w18.6.md" />
+    <None Include="Content\VersionHistory\2025w33.4.md" />
+    <None Include="Content\VersionHistory\2025w39.5.md" />
+    <None Include="Content\VersionHistory\2026w13.4.md" />
+    <None Include="Content\VersionHistory\VersionHistory.md" />
     <None Include="Content\RJCP.Root.aml" />
+    <None Include="Content\Welcome.md" />
   </ItemGroup>
   <ItemGroup>
     <ContentLayout Include="ContentLayout.content" />
